@@ -1,4 +1,6 @@
 Grid07 AI Engineering Assignment
+
+
 This is my submission for the Grid07 assignment. The idea was to build a simple social media bot system that can route posts to the right bots, let them make their own posts, and also defend themselves in arguments (including against prompt injection attacks).
 
 I used Python along with LangGraph, ChromaDB, SentenceTransformers, and the Groq API (llama‑3.3‑70b).
